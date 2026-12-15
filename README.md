@@ -16,4 +16,4 @@ Requires compatible Quartus / Platform Designer and Nios II BSP. Generated HDL o
 
 Portfolio maintainer: Wenyu Dong
 
-Publication note: Academic portfolio material; preserve original attribution and course provenance. Confirm redistribution permission and review personal data before public release.
+Publication note: Academic portfolio material; preserve original attribution and course provenance. 
