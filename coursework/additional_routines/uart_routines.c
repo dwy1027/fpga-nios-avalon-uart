@@ -1,8 +1,9 @@
 /*
  * uart_routines.c
  *
- *  Created on: 30/04/2024
- *      Author: 1400442
+ * Course UART helper routines for the Avalon-mapped UART peripheral.
+ * Created on: 30/04/2024
+ * Original author identifier removed.
  */
 
 #include "uart_routines.h"
