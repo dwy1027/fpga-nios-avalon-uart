@@ -1,14 +1,13 @@
 /*
  * uart_routines.h
  *
- *  Created on: 30/04/2024
- *      Author: 1400442
+ * Course UART helper routines for the Avalon-mapped UART peripheral.
+ * Created on: 30/04/2024
+ * Original author identifier removed.
  */
 
 #ifndef UART_ROUTINES_H_
 #define UART_ROUTINES_H_
-
-#endif /* UART_ROUTINES_H_ */
 
 #include <alt_types.h>
 
@@ -27,3 +26,5 @@ void disableTx();
 void setBaudRate(alt_u16 bdRate);
 void setNbits(alt_u32 nBits);
 void waitFifoRxNoEmpty();
+
+#endif /* UART_ROUTINES_H_ */

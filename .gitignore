@@ -1,8 +1,48 @@
+# C / Nios II build outputs
 *.o
+*.d
 *.elf
 *.bin
 *.out
-*.log
-.env
+*.map
+*.objdump
+*.hex
+obj/
+mem_init/
+
+# Quartus / Platform Designer
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+.qsys_edit/
+*.qws
+*.rpt
+*.smsg
+*.summary
+*.jdi
+*.pin
+*.sof
+*.pof
+*.jic
+*.rbf
+*.qar
+*.bak
+*.qdf
+*.sld
+c5_pin_model_dump.txt
+*_generation.rpt
+
+# Eclipse / Nios II EDS metadata
 .metadata/
+
+# Local / editor
+.env
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
 build/
+*.log
